@@ -1,0 +1,29 @@
+# Virtual environments and Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Local data and fitted models are generated during setup
+data/*.csv
+models/*.joblib
+*.pkl
+
+# Local secrets and editor settings
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
